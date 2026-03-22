@@ -1,0 +1,59 @@
+2026-03-20 15:48:09 INFO  c.e.p.ProductServiceApplication - Starting ProductServiceApplication using Java 21.0.2 with PID 7501 (/Users/pouudemy/Documents/product-service/target/classes started by pouudemy in /Users/pouudemy/Documents/product-service)
+2026-03-20 15:48:09 DEBUG c.e.p.ProductServiceApplication - Running with Spring Boot v3.3.2, Spring v6.1.11
+2026-03-20 15:48:09 INFO  c.e.p.ProductServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-20 15:48:12 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=ca479af3-1106-33a8-8a81-a731f9d795fd
+2026-03-20 15:48:12 WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-03-20 15:48:12 WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-03-20 15:48:13 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8082 (http)
+2026-03-20 15:48:13 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-20 15:48:13 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-03-20 15:48:13 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-20 15:48:13 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3540 ms
+2026-03-20 15:48:15 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-03-20 15:48:15 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-20 15:48:15 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-03-20 15:48:16 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-03-20 15:48:16 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-03-20 15:48:16 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1773996496856 with initial instances count: 2
+2026-03-20 15:48:16 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application PRODUCT-SERVICE with eureka with status UP
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1773996496868, current=UP, previous=STARTING]
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PRODUCT-SERVICE/10.10.20.99:product-service:8082: registering service...
+2026-03-20 15:48:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8082 (http) with context path '/'
+2026-03-20 15:48:16 INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8082
+2026-03-20 15:48:16 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PRODUCT-SERVICE/10.10.20.99:product-service:8082 - registration status: 204
+2026-03-20 15:48:16 INFO  c.e.p.ProductServiceApplication - Started ProductServiceApplication in 10.44 seconds (process running for 12.66)
+2026-03-20 15:50:51 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20 15:50:51 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-20 15:50:51 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 78 ms
+2026-03-20 15:50:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-20 15:50:55 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2475f8b1
+2026-03-20 15:50:55 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-20 15:50:55 DEBUG c.e.p.r.ProductRepository.findAll - ==>  Preparing: select * from products order by created_at desc
+2026-03-20 15:50:55 DEBUG c.e.p.r.ProductRepository.findAll - ==> Parameters: 
+2026-03-20 15:50:56 DEBUG c.e.p.r.ProductRepository.findAll - <==      Total: 3
+2026-03-20 15:51:48 DEBUG c.e.p.r.ProductRepository.findAll - ==>  Preparing: select * from products order by created_at desc
+2026-03-20 15:51:48 DEBUG c.e.p.r.ProductRepository.findAll - ==> Parameters: 
+2026-03-20 15:51:48 DEBUG c.e.p.r.ProductRepository.findAll - <==      Total: 3
+2026-03-20 15:53:16 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-03-20 15:58:16 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-03-20 16:00:34 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application PRODUCT-SERVICE with eureka with status DOWN
+2026-03-20 16:00:34 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1773997234484, current=DOWN, previous=UP]
+2026-03-20 16:00:34 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PRODUCT-SERVICE/10.10.20.99:product-service:8082: registering service...
+2026-03-20 16:00:34 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PRODUCT-SERVICE/10.10.20.99:product-service:8082 - registration status: 204
+2026-03-20 16:00:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-20 16:00:35 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-20 16:00:35 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-03-20 16:00:38 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-03-20 16:00:38 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PRODUCT-SERVICE/10.10.20.99:product-service:8082 - deregister  status: 200
+2026-03-20 16:00:38 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
